@@ -1,4 +1,9 @@
 Dagbók fyrir lokaverkefni
 
 Dagur 1(22.11.2018):<br>
+Kæra dagbók <br>
 Í dag setti ég allar tölvur,switcha,routera og servera inn og bætti ports eftir þörf á routerana (PT-Empty) og tengdi allt saman
+
+Dagur 2(26.11.2018):<br>
+Kæra dagbók <br>
+Í dag bjó ég til öll vlön á vörðuskóla switchunum og assignaði þeim á viðkomandi ports og configuraði trunking á milli switcha, einnig skipti ég út Varða-X.Hæð switchunum fyrir PT-Empty og setti inn Gigabit tengingu á þá til að hafa á milli switchana.
