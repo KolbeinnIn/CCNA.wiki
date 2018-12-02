@@ -11,3 +11,7 @@ Kæra dagbók <br>
 Dagur 3(29.11.2018)<br>
 Kæra dagbók <br>
 Í dag kláraði ég að búa til öll vlönin á management switchinum og viðeigandi vlön á Varða.x hæð switchunum, einnig configuraði ég inter vlan routing á Varða-Main switchinum (öll subinterface tilbúinn með encapsulation og ip address). Ég setti líka default gateway á alla switchana og ip á managament vlan á öllum switchunum. Einnig configuraði ég trunking á öllum switchum
+
+Dagur 4(2.12.2018)<br>
+Kæra dagbók <br>
+Í dag configuraði ég öll vlön, á öllum switchum á háteigsvegi, switchport mode access og trunk á viðeigandi port, management vlan ip addressur á alla switchana og öll subinterfaces á háteigsvegi-edge. Nema að það virkar ekki að pinga frá tölvum á switchum: Há-S1-Tölvu og Há-Skrifstofa og Bókasafn. Get ekki fundið út af hverju, búinn að reyna allt.
