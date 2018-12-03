@@ -17,3 +17,6 @@ Kæra dagbók <br>
 Í dag configuraði ég öll vlön, á öllum switchum á háteigsvegi, switchport mode access og trunk á viðeigandi port, management vlan ip addressur á alla switchana og öll subinterfaces á háteigsvegi-edge og default gateway á alla switcha þar. Nema að það virkar ekki að pinga frá tölvum á switchum: Há-S1-Tölvu og Há-Skrifstofa og Bókasafn. Get ekki fundið út af hverju, búinn að reyna allt.
 
 Dagur 5(3.12.2018)<br>
+Kæra dagbók <br>
+Í dag:
+laga vlan þannig hægt se að pinga a milli allstaðar a hateigsvegi, route var buið til á skolavörðu-edge, hateigsvegi main og hafnafirði-main (bara default route og eitt route sem fer inn á háteigsveg). Einnig setti ég ip tölur á interfaces á milli routera
