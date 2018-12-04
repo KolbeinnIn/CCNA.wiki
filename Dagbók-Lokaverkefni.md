@@ -18,7 +18,9 @@ Kæra dagbók <br>
 
 Dagur 5(3.12.2018)<br>
 Kæra dagbók <br>
-Í dag:
+Í dag:<br>
 laga vlan þannig hægt se að pinga a milli allstaðar a hateigsvegi, route var buið til á skolavörðu-edge, hateigsvegi main og hafnafirði-main (bara default route og eitt route sem fer inn á háteigsveg). Einnig setti ég ip tölur á interfaces á milli routera
 
 Dagur 6(4.12.2018)<br>
+Kæra dagbók <br>
+Í dag kláraði ég öll vlön,trunking,access,allt sem tengist vlönum á hafnarfirði sem gerir öll vlön 100% kláruð í öllum byggingum. Ég gerði static routes í skólavarða edge fyrir öll networkin á háteigsvegi og hafnarfirði, einnig RIPv2 á Skólavarða-Edge, network, passive-interface, redistribute static og allan pakkann þar, RIPv2 á Skólavarða-Internal, redistribute static (það kemur static route seinna fyrir skólavarða-Servers og Skrifstofa), passive-interface, network og allan pakkann. Varða-main, passive-interface, öll networkin sem hann kann, no auto-summary og allt það (nenni ekki að skrifa inn öll commandin), dhcp virkar fyrir allar tölvur (thank god) og það virkar að pinga allt hvar sem er.
