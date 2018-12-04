@@ -20,3 +20,5 @@ Dagur 5(3.12.2018)<br>
 Kæra dagbók <br>
 Í dag:
 laga vlan þannig hægt se að pinga a milli allstaðar a hateigsvegi, route var buið til á skolavörðu-edge, hateigsvegi main og hafnafirði-main (bara default route og eitt route sem fer inn á háteigsveg). Einnig setti ég ip tölur á interfaces á milli routera
+
+Dagur 6(4.12.2018)<br>
