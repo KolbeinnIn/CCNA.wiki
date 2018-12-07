@@ -28,3 +28,6 @@ Kæra dagbók <br>
 Dagur 7(6.12.2018)<br>
 Kæra dagbók<br>
 Í dag byrjaði ég á og kláraði allt sem tengist ssh með username "admin" og password "cisco", crypto key % 1024, enable secret cisco, og slökkti á öllum ónotuðu portum á öllum switchum. Allar tölvur geta tengst með ssh hvaðan sem er í hvaða switch sem er (nema Skólavarða-Skrifstofa og Servers), ip address er 192.168.99.0/26, varða: .0-.63, háteigsvegur: .64-.127, hafnarfjörður: .128-.191
+
+Dagur 8(7.12.2018)<br>
+Kæra dagbók<br>
