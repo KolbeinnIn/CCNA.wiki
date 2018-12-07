@@ -31,3 +31,4 @@ Kæra dagbók<br>
 
 Dagur 8(7.12.2018)<br>
 Kæra dagbók<br>
+Í dag configuraði ég vlans á skólavörðu-servers og skrifstofu og allt sem tengist því, ssh og serverana sjálfa, bætti inn dns-server í öll dhcp-poolin, setti service password-encryption og enable secret cisco á alla switcha og routera. Allar tölvur geta pingað alla servera nema starfsmenn, einungis tölvur á starfsmanna vlani geta tengst honum. Einnig configuraði ég port security á switchum: S1-1 og S2-1
